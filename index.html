@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Anotador Truco</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+    <div class="tablero">
+
+        <div class="menu-top">
+            <button onclick="reiniciar()" class="btn-reset">
+                <span class="material-icons">refresh</span> REINICIAR
+            </button>
+            <div class="limite">A 30 PUNTOS</div>
+        </div>
+
+        <div class="equipos-container">
+
+            <div class="equipo nosotros">
+                <h2>NOSOTROS</h2>
+                <div class="puntaje neon-text" id="score-nos">0</div>
+                <div class="botones">
+                    <button class="btn-sumar" onclick="sumar('nos')">+1</button>
+                    <button class="btn-restar" onclick="restar('nos')">-1</button>
+                </div>
+                <div class="status" id="status-nos">MALAS</div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="equipo ellos">
+                <h2>ELLOS</h2>
+                <div class="puntaje neon-text" id="score-ellos">0</div>
+                <div class="botones">
+                    <button class="btn-sumar" onclick="sumar('ellos')">+1</button>
+                    <button class="btn-restar" onclick="restar('ellos')">-1</button>
+                </div>
+                <div class="status" id="status-ellos">MALAS</div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="modal-ganador" class="modal oculto">
+        <div class="modal-content">
+            <h1 id="texto-ganador">¡GANARON ELLOS!</h1>
+            <span class="emoji-trofeo">🏆</span>
+            <button onclick="reiniciar()" class="btn-nueva">NUEVA PARTIDA</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,192 @@
+body {
+    background-color: #050505;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    overflow: hidden;
+    /* Que no se pueda scrollear */
+    user-select: none;
+    /* Que no se pueda seleccionar texto */
+}
+
+.tablero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* MENU SUPERIOR */
+.menu-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background-color: #111;
+    border-bottom: 2px solid #333;
+}
+
+.btn-reset {
+    background: none;
+    border: 1px solid #444;
+    color: #888;
+    padding: 5px 15px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.limite {
+    color: #555;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/* EQUIPOS */
+.equipos-container {
+    flex: 1;
+    display: flex;
+    position: relative;
+}
+
+.equipo {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.divider {
+    width: 2px;
+    background: #222;
+}
+
+/* COLORES DE EQUIPO */
+.nosotros h2 {
+    color: #00ff88;
+    text-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+.ellos h2 {
+    color: #00ccff;
+    text-shadow: 0 0 10px rgba(0, 204, 255, 0.3);
+}
+
+/* PUNTAJES DIGITALES */
+.puntaje {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 6rem;
+    /* GIGANTE */
+    margin: 20px 0;
+}
+
+.nosotros .puntaje {
+    color: #00ff88;
+}
+
+.ellos .puntaje {
+    color: #00ccff;
+}
+
+/* ESTADO (BUENAS/MALAS) */
+.status {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    background: #111;
+    padding: 5px 15px;
+    border-radius: 10px;
+}
+
+/* BOTONES GRANDES */
+.botones {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-sumar,
+.btn-restar {
+    border: none;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    width: 70px;
+    height: 70px;
+    cursor: pointer;
+    background-color: #222;
+    color: white;
+    transition: transform 0.1s;
+}
+
+.btn-sumar:active,
+.btn-restar:active {
+    transform: scale(0.90);
+    background-color: #444;
+}
+
+.btn-sumar {
+    background-color: #1a1a1a;
+    border: 2px solid #333;
+}
+
+.btn-restar {
+    background-color: transparent;
+    color: #555;
+    font-size: 1.2rem;
+}
+
+/* MODAL VICTORIA */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.oculto {
+    display: none;
+}
+
+.modal-content {
+    text-align: center;
+    animation: zoomIn 0.3s ease;
+}
+
+.emoji-trofeo {
+    font-size: 5rem;
+    display: block;
+    margin: 20px 0;
+}
+
+.btn-nueva {
+    background-color: #00ff88;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 30px;
+    color: black;
+    cursor: pointer;
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0);
+    }
+
+    to {
+        transform: scale(1);
+    }
+}
